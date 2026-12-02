@@ -1,4 +1,6 @@
-"""Revision ID: a1b2c3d4e5f6
+"""Delete a CV's analyses when the CV is deleted
+
+Revision ID: a1b2c3d4e5f6
 Revises: 672d0b93c86c
 Create Date: 2026-07-05 09:00:00.000000
 """

@@ -42,7 +42,7 @@ def test_signup_rejects_short_password(client):
 def test_get_me(client, auth_headers):
     response = client.get("/auth/me", headers=auth_headers)
     assert response.status_code == 200
-    assert response.json()["email"] == "ahmadyounes@example.com"
+    assert response.json()["email"] == "test@example.com"
 
 
 def test_protected_route_requires_auth(client):

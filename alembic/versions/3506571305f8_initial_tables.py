@@ -1,4 +1,6 @@
-"""Revision ID: 3506571305f8
+"""Create users, cv_files and ats_analyses tables
+
+Revision ID: 3506571305f8
 Revises:
 Create Date: 2026-07-04 19:13:13.954938
 """

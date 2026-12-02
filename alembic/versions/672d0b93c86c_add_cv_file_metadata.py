@@ -1,4 +1,6 @@
-"""Revision ID: 672d0b93c86c
+"""Add CV file metadata columns
+
+Revision ID: 672d0b93c86c
 Revises: 3506571305f8
 Create Date: 2026-07-05 08:15:10.308001
 """
